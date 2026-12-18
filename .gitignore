@@ -1,0 +1,28 @@
+# Everything the tool writes while it runs: real traffic, names and addresses of real devices
+captures/
+logs/
+exports/
+*.log
+*.pcap
+*.pcapng
+*.cap
+*.db
+*.db-*
+*.sqlite*
+
+# Keys and own settings
+NetGuard/config/ai_config.json
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.ssh/
+.bash_history
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

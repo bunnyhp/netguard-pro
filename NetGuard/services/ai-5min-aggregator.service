@@ -1,0 +1,22 @@
+[Unit]
+Description=AI 5-Minute Data Aggregator Service
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=netguard
+Group=netguard
+WorkingDirectory=/home/netguard/NetGuard/scripts
+ExecStart=/usr/bin/python3 /home/netguard/NetGuard/scripts/ai_5min_aggregator.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment variables
+Environment=PYTHONPATH=/home/netguard/NetGuard/scripts
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
